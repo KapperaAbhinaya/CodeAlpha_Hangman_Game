@@ -10,10 +10,15 @@ The player is allowed a maximum of 6 incorrect attempts to guess the word correc
 
 🎯 Objectives:
 > Develop a simple interactive word-guessing game.
+
 > Understand Python programming fundamentals.
+
 > Implement random word selection.
+
 > Practice loops and conditional statements.
+ 
 🛠️ Technologies Used:
+
 Python
 
 Visual Studio Code :
